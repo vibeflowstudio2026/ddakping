@@ -87,3 +87,5 @@ lang: ko
 ---
 
 [개인정보처리방침](/ddakping/privacy) · [이용약관](/ddakping/terms) · [위치기반서비스 이용약관](/ddakping/location-terms)
+
+특허 출원 중(출원번호 제10-2026-0263955호)
